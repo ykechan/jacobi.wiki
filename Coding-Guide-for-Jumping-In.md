@@ -15,7 +15,7 @@ Please.
 It is a big feature that Jacobi is testable and verifiable. For new functions or implementations, please write Unit test cases. Please incorporate the test cases in a pre-demonstrated spreadsheet, and verify the input and output. In that way the test cases are humanly readable and verifiable using external software, and has been made easy using existing framework. Please follow other test cases.
 
 # Protected over private
-For testability again, most methods are protected instead of strictly private. In Java protected are accessible within package, makes classes easily mocked and verified step by step. Fields are recommended to be private though.
+For testability again, most methods are protected instead of strictly private. In Java protected are accessible within package, making classes easily mocked and verified step by step. Fields are recommended to be private though.
 
 # Test Driven Development
 Tests are not necessarily written first, but recommended to write in parallel with the implementation code. 
