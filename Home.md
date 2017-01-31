@@ -8,7 +8,7 @@ I chose this particular topic for a various of reasons.
 
 ###Java
 
-Java in recently years harbored quite a lot of hate, branding it aged, bloated, verbose and enterprisey. Many new developments turn their gaze on more modern language such as Scala, Kotlin or even Javascript (Node JS). However not that I think Java is perfect, I do find it to be adequate, explicit, matured and well-organized. It is widely adopted and is the most popular programming language in the world. I think I can reach to a wider audience writing in Java, especially for a open-source library.
+Java in recently years harbored quite a lot of hate, branding it aged, bloated, verbose and enterprisey. Many new developers turn their gaze on more modern language such as Scala, Kotlin or even Javascript (Node JS). However not that I think Java is perfect, I do find it to be adequate, explicit, matured and well-organized. It is widely adopted and is the most popular programming language in the world. I think I can reach to a wider audience writing in Java, especially for a open-source library.
 
 ###Matrix
 
