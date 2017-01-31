@@ -2,7 +2,7 @@ Matrix computation is a large topic with subjects ranging from trivial to scary.
 
 # Read [Facade.java](https://github.com/ykechan/jacobi/blob/master/jacobi/src/main/java/jacobi/api/annotations/Facade.java), [Implementation.java](https://github.com/ykechan/jacobi/blob/master/jacobi/src/main/java/jacobi/api/annotations/Implementation.java) and [Functor.java](https://github.com/ykechan/jacobi/blob/master/jacobi/src/main/java/jacobi/core/facade/Functor.java)
 
-Matrix operations are often complex enough to warrant its own implementation class, however programmers may find it difficult to search through the implementation class and figure out how to use it. This little framework I called Facade provide group different functions into a module (as an interface), and invoked the annotated implementation class by proxy. For extension of features, create a new facade and link methods to your implementation.
+Matrix operations are often complex enough to warrant its own implementation class, however programmers may find it difficult to search through the implementation classes and figure out how to use it. This little framework I called Facade provide grouping of different functions into a module (as an interface), and invoke the annotated implementation class by proxy. For extension of features, create a new facade and link methods to your implementation.
 
 # Can we use Spring/Guava/<insert your favorite framework here>
 
