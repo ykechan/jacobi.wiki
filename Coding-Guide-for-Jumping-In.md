@@ -4,7 +4,7 @@ Matrix computation is a large topic with subjects ranging from trivial to scary.
 
 Matrix operations are often complex enough to warrant its own implementation class, however programmers may find it difficult to search through the implementation classes and figure out how to use it. This little framework I called Facade provide grouping of different functions into a module (as an interface), and invoke the annotated implementation class by proxy. For extension of features, create a new facade and link methods to your implementation.
 
-# Can we use Spring/Guava/<insert your favorite framework here>
+# Can we use Spring/Guava/&lt;insert your favorite framework here&gt;
 
 Jacobi is supposed to be a library, and keeping it lightweight is definitely beneficial. Also, I want to avoid it collide with the client's favorite framework. Besides, think twice about it and you probably wouldn't need that here anyway.
 
